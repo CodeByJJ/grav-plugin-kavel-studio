@@ -1,0 +1,65 @@
+name: Kavel Studio
+slug: kavel-studio
+type: plugin
+version: 1.0.0
+description: "Kavel is a free AI video generator and AI image generator — 4K clips with sound, and images you can run without an account or a card. Embed studio cards, Twig helpers, and OpenAPI 3.1 / Streamable HTTP MCP helpers in Grav 1.7 and 2.0 sites."
+icon: film
+author:
+  name: Kavel
+  email: support@kavel.ai
+  url: https://www.kavel.ai/
+homepage: https://github.com/CodeByJJ/grav-plugin-kavel-studio
+docs: https://www.kavel.ai/video/happy-heavenly-birthday
+demo: https://www.kavel.ai/video/happy-heavenly-birthday
+keywords: ai, video, image, generator, openapi, mcp, twig, media, kavel
+bugs: https://github.com/CodeByJJ/grav-plugin-kavel-studio/issues
+license: MIT
+compatibility:
+  grav: ['1.7', '2.0']
+dependencies:
+  - { name: grav, version: '>=1.7.0' }
+  - { name: php, version: '>=7.4.0' }
+
+form:
+  validation: strict
+  fields:
+    enabled:
+      type: toggle
+      label: PLUGIN_ADMIN.PLUGIN_STATUS
+      highlight: 1
+      default: 0
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    api_key:
+      type: password
+      label: PLUGIN_KAVEL_STUDIO.API_KEY
+      help: PLUGIN_KAVEL_STUDIO.API_KEY_HELP
+      default: ''
+
+    default_aspect_ratio:
+      type: select
+      label: PLUGIN_KAVEL_STUDIO.DEFAULT_ASPECT_RATIO
+      default: '9:16'
+      options:
+        '9:16': '9:16 Vertical'
+        '16:9': '16:9 Widescreen'
+        '1:1': '1:1 Square'
+
+    default_studio_url:
+      type: text
+      label: PLUGIN_KAVEL_STUDIO.DEFAULT_STUDIO_URL
+      default: 'https://www.kavel.ai/video/happy-heavenly-birthday'
+
+    openapi_url:
+      type: text
+      label: PLUGIN_KAVEL_STUDIO.OPENAPI_URL
+      default: 'https://www.kavel.ai/api/v1/openapi.json'
+
+    mcp_endpoint:
+      type: text
+      label: PLUGIN_KAVEL_STUDIO.MCP_ENDPOINT
+      default: 'https://www.kavel.ai/api/mcp'
