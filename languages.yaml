@@ -1,0 +1,8 @@
+en:
+  PLUGIN_KAVEL_STUDIO:
+    API_KEY: Kavel API Key (Optional)
+    API_KEY_HELP: Optional Bearer token from https://www.kavel.ai/ for authenticated video and high-volume requests. Image endpoints also support anonymous x-anon-id requests.
+    DEFAULT_ASPECT_RATIO: Default Aspect Ratio
+    DEFAULT_STUDIO_URL: Default Studio URL
+    OPENAPI_URL: OpenAPI 3.1 Specification URL
+    MCP_ENDPOINT: Remote Streamable HTTP MCP Endpoint
