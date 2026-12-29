@@ -1,0 +1,6 @@
+enabled: true
+api_key: ''
+default_aspect_ratio: '9:16'
+default_studio_url: 'https://www.kavel.ai/video/happy-heavenly-birthday'
+openapi_url: 'https://www.kavel.ai/api/v1/openapi.json'
+mcp_endpoint: 'https://www.kavel.ai/api/mcp'
